@@ -13,5 +13,5 @@ DRIVE:
 https://drive.google.com/drive/folders/1Enuq0IF9rVuEeJiDXdyIlSQX2em1KBAB?usp=sharing
 
 
-GC:
+Google Collab:
 https://colab.research.google.com/drive/1SEu2BGfHTQJEYSMBDMhtfN6znMXuoGMK?usp=sharing
